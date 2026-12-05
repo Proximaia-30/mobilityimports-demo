@@ -306,7 +306,7 @@ function frame(){
     var bike=ride.querySelector('.bike');
     var ghost=ride.querySelector('.ghost');
     var x=(p*2-1)*46;
-    bike.style.transform='translate3d('+x+'vw,'+(Math.sin(p*Math.PI)*-3)+'vh,0) rotate('+((p*2-1)*3)+'deg)';
+    bike.style.transform='translate3d('+x+'vw,0,0)';
     ghost.style.transform='translate3d('+((p*2-1)*-14)+'vw,0,0)';
   }
   for(var i=0;i<pls.length;i++){
