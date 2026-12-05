@@ -129,7 +129,19 @@ header .btn{flex-shrink:0;padding:10px 14px;font-size:14px}
 *{animation:none!important;transition:none!important}
 .reveal{opacity:1;transform:none}
 }
-@media(max-width:700px){.hero{padding-top:84px;gap:16px}.hero .right img{max-height:none;height:30svh;object-fit:cover;object-position:center 60%}.hero .logo{display:none}.hero h1{font-size:clamp(30px,9vw,42px);line-height:1.05}}</style>
+@media(max-width:700px){.hero{padding-top:84px;gap:16px}.hero .right img{max-height:none;height:30svh;object-fit:cover;object-position:center 60%}.hero .logo{display:none}.hero h1{font-size:clamp(30px,9vw,42px);line-height:1.05}}
+/* ajustes: sem zoom no catalogo, logo maior, secao assistencia */
+.band .im img{scale:1!important;width:100%;height:auto;max-height:520px;object-fit:contain;background:#000}
+.band .plx{transform:none!important}
+header img{height:56px!important}
+@media(max-width:820px){header img{height:58px!important;max-width:56vw}.hero{padding-top:100px!important}}
+@media(min-width:821px){.hero .logo{width:min(380px,70%)}}
+.assist .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.assist .it{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}
+.assist .it b{display:block;color:var(--lime);font-size:1.15rem;margin-bottom:.35rem}
+.assist .it span{color:var(--mut)}
+@media(max-width:820px){.assist .grid3{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <header><div class="wrap">
@@ -225,6 +237,16 @@ header .btn{flex-shrink:0;padding:10px 14px;font-size:14px}
 <h3>Quiosque Bangu Shopping</h3>
 <p>Bangu Shopping, Rio de Janeiro<br>Prático para conhecer os modelos durante o passeio</p>
 </div>
+</div>
+</div></section>
+
+<section class="assist" id="assistencia"><div class="wrap reveal">
+<h2>Assistência <em>técnica própria</em></h2>
+<p class="lead">Comprou na Mobility Imports, continua com suporte da loja.</p>
+<div class="grid3">
+<div class="it"><b>Assistência própria</b><span>Suporte técnico da própria loja para a sua moto elétrica.</span></div>
+<div class="it"><b>Garantia</b><span>Compra com garantia, para rodar com tranquilidade.</span></div>
+<div class="it"><b>Duas lojas no RJ</b><span>Atendimento em duas unidades, veja os endereços acima.</span></div>
 </div>
 </div></section>
 
